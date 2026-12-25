@@ -1,0 +1,40 @@
+{
+  "apps": {
+    "Calculator": "calc.exe",
+    "Notepad": "notepad.exe",
+    "Explorer": "explorer.exe",
+    "Task Manager": "taskmgr.exe",
+    "Command Prompt": "cmd.exe",
+    "Windows Settings": "ms-settings:"
+  },
+  "urls": {
+    "YouTube": "https://www.youtube.com",
+    "YouTube Music": "https://music.youtube.com",
+    "Google": "https://www.google.com",
+    "Gmail": "https://mail.google.com",
+    "ChatGPT Web": "https://chatgpt.com",
+    "Telegram Web": "https://web.telegram.org"
+  },
+  "aliases": {
+    "browser": "Firefox",
+    "chrome": "Google Chrome",
+    "edge": "Microsoft Edge",
+    "vscode": "Visual Studio Code",
+    "vs code": "Visual Studio Code",
+    "yt": "YouTube",
+    "music": "YouTube Music",
+    "youtube music": "YouTube Music",
+    "mail": "Gmail",
+    "calc": "Calculator",
+    "settings": "Windows Settings",
+    "ютуб": "YouTube",
+    "ютуб музика": "YouTube Music",
+    "браузер": "Firefox",
+    "хром": "Google Chrome",
+    "калькулятор": "Calculator",
+    "блокнот": "Notepad",
+    "провідник": "Explorer",
+    "диспетчер завдань": "Task Manager",
+    "налаштування": "Windows Settings"
+  }
+}
